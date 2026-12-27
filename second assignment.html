@@ -1,186 +1,141 @@
-<!-- About the project, let me tell you what you have to do. You have to use semantic elements, such as the header. Take any website as a demo. In that website, for the header, try to create everything that's used in it inside a header element. Do the same if there's a sidebar.
-
-Let me mention the W3Schools website as an example. You can see a header, a nav bar, a sidebar, the main content and a footer. In the same way, you have to use all these elements.
-
-Inside the header, you'll create a list, an unordered list. In the sidebar, you'll create an ordered list. Inside the main section, you'll create a description list. And in the footer, you can use some other elements of this kind. -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
+    <meta name="description" content="A simple demonstration of semantic HTML page structure.">
+    <title>Semantic HTML Demo</title>
+    <!-- <style>
+         :root {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #1f2937;
+            background: #f4f7f8;
             line-height: 1.6;
-            color: #333;
         }
+
+        * { box-sizing: border-box; }
+        body { margin: 0; }
 
         header {
-            background: #2c3e50;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem clamp(1rem, 5vw, 4rem);
             color: #fff;
-            padding: 1rem 2rem;
+            background: #174c43;
+        }
+
+        header img { display: block; border-radius: 50%; object-fit: cover; }
+        header h1 { margin: 0; font-size: 1.5rem; }
+        header nav { margin-left: auto; }
+
+        header ul, footer ul {
             display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1.25rem;
-        }
-
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .brand img {
-            width: 80px;
-            height: 80px;
-            display: block;
-            object-fit: contain;
-        }
-
-        .brand h1 {
+            flex-wrap: wrap;
+            gap: 0.5rem 1.25rem;
             margin: 0;
-            font-size: 1.8rem;
-            white-space: nowrap;
-        }
-
-        nav ol {
-            list-style: none;
             padding: 0;
-            margin: 0;
-            display: flex;
-            gap: 1.5rem;
+            list-style: none;
         }
 
-        nav ol li a {
-            color: #fff;
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        nav ol li a:hover {
-            text-decoration: underline;
-        }
+        header a, footer a { color: inherit; text-decoration: none; }
+        header a:hover, footer a:hover { text-decoration: underline; }
 
         .page-layout {
             display: grid;
-            grid-template-columns: 220px 1fr;
-            min-height: calc(100vh - 112px);
+            grid-template-columns: minmax(12rem, 16rem) minmax(0, 1fr);
+            min-height: calc(100vh - 170px);
         }
 
         aside {
-            background: #ecf0f1;
-            padding: 1.5rem 2rem;
+            padding: 1.5rem clamp(1rem, 3vw, 2rem);
+            background: #e4efec;
+            border-right: 1px solid #cbd9d5;
         }
 
-        aside h2 {
-            margin-top: 0;
+        aside h2, main h2 { margin-top: 0; }
+        aside ol { padding-left: 1.5rem; }
+        aside li { padding: 0.35rem 0; }
+        aside a { color: #174c43; }
+
+        main { width: min(100%, 60rem); padding: clamp(1.5rem, 5vw, 4rem); }
+        main section {
+            padding: 1.5rem;
+            background: #fff;
+            border: 1px solid #dce5e2;
+            border-radius: 0.75rem;
         }
 
-        aside ol {
-            padding-left: 1.25rem;
+        dl { margin-bottom: 0; }
+        dt { margin-top: 1.25rem; color: #174c43; font-weight: 700; }
+        dt:first-child { margin-top: 0; }
+        dd { margin: 0.25rem 0 0 1rem; }
+
+        footer { padding: 1.25rem clamp(1rem, 5vw, 4rem); color: #fff; background: #123b35; }
+        footer h2 { margin: 0 0 0.75rem; font-size: 1.1rem; }
+        footer p { margin: 0.75rem 0 0; color: #d4e4df; }
+
+        @media (max-width: 700px) {
+            header { flex-wrap: wrap; }
+            header nav { width: 100%; margin-left: 0; }
+            .page-layout { grid-template-columns: 1fr; }
+            aside { border-right: 0; border-bottom: 1px solid #cbd9d5; }
+            aside ol { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; }
         }
-
-        aside ol li {
-            margin-bottom: 0.75rem;
-        }
-
-        aside ol li a {
-            color: #2c3e50;
-            text-decoration: none;
-        }
-
-        main {
-            padding: 2rem;
-        }
-
-        main dl {
-            display: grid;
-            grid-template-columns: 150px 1fr;
-            gap: 0.5rem 1rem;
-        }
-
-        main dt {
-            font-weight: bold;
-        }
-
-        footer {
-            background: #2c3e50;
-            color: #fff;
-            padding: 1rem 2rem;
-            text-align: center;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-
-            nav ul {
-                flex-wrap: wrap;
-                gap: 0.75rem 1.25rem;
-            }
-
-            .page-layout {
-                grid-template-columns: 1fr;
-            }
-
-            main dl {
-                grid-template-columns: 1fr;
-            }
-        }
-
-    </style>
+    </style> -->
 </head>
 <body>
     <header>
-        <div class="brand">
-            <a href="#"><img src="DZ Demon Zorua Gaming Logo.png" alt="DZ Demon Zorua Gaming Logo"></a>
-            <h1>Second Assignment</h1>
-        </div>
-        <nav>
-            <ol>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Contact</a></li>
-            </ol>
+        <a href="#home" aria-label="Semantic HTML Demo home">
+            <img src="DZ Demon Zorua Gaming Logo.png" alt="Demon Zorua Gaming logo" width="64" height="64">
+        </a>
+        <h1 id="home">Semantic HTML Demo</h1>
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#html-structure">Main content</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
     <div class="page-layout">
-        <aside>
-            <h2>Topics</h2>
-            <ol>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ol>
+        <aside aria-labelledby="sidebar-title">
+            <nav aria-label="Page contents">
+                <h2 id="sidebar-title">Page contents</h2>
+                <ol>
+                    <li><a href="#html-topic">HTML</a></li>
+                    <li><a href="#css-topic">CSS</a></li>
+                    <li><a href="#javascript-topic">JavaScript</a></li>
+                </ol>
+            </nav>
         </aside>
 
-        <main>
-            <h2>Website Information</h2>
-            <dl>
-                <dt id="about">About</dt>
-                <dd>Learn more about this website.</dd>
-
-                <dt id="services">Services</dt>
-                <dd>Explore the services provided.</dd>
-
-                <dt id="contact">Contact</dt>
-                <dd>Get in touch for more information.</dd>
-            </dl>
+        <main id="html-structure">
+            <section aria-labelledby="main-title">
+                <h2 id="main-title">This is Main Content</h2>
+                <p>These technologies work together to create modern web pages:</p>
+                <dl>
+                    <dt id="html-topic">HTML</dt>
+                    <dd>HTML is the standard markup language for creating web pages.</dd>
+                    <dt id="css-topic">CSS</dt>
+                    <dd>CSS is used to style and lay out web pages.</dd>
+                    <dt id="javascript-topic">JavaScript</dt>
+                    <dd>JavaScript is a programming language that can add dynamic and interactive behavior to web pages.</dd>
+                </dl>
+            </section>
         </main>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Demon Zorua Gaming</p>
+    <footer id="contact">
+        <h2>This is Footer</h2>
+        <nav aria-label="Footer navigation">
+            <ul>
+                <li><a href="#home">Back to top</a></li>
+                <li><a href="#html-structure">Main content</a></li>
+            </ul>
+        </nav>
+        <p><small>&copy; 2026 Demon Zorua. All rights reserved.</small></p>
     </footer>
-
 </body>
 </html>
